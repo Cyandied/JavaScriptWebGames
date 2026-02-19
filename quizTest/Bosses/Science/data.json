@@ -1,0 +1,173 @@
+{
+    "name":"Science",
+    "displayname":"Skør Videnskabsmand",
+    "health":50,
+    "questions": [
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Når du for stød, hvilke af disse har da størst indfyldelse på dødeligheden af strømmen?",
+            "canswer":"Ampere",
+            "wanswers": [
+                "Volt",
+                "Varmen",
+                "Ledningens materiale"
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Hvis du skal udregne den potentielle energi af en bold som sidder på toppen af en rutchebane skal du bruge?",
+            "canswer":"Massen af bolden, højden af rutchebanen, og tyngdeaccelerationen.",
+            "wanswers": [
+                "Massen af bolden, distancen mellem boldens position og dens forventede landingspunkt, og tyngdeaccelerationen.",
+                "Massen af bolden, længden af rutchebanens bane, og tyngdeaccelerationen."
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"10",
+            "question":"Planteceller er unikke, til dels, grundet af at de har en cellevæg frem for en cellemembran.",
+            "canswer":true
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Hvorfor må man ikke blande rengøringstoffer med klorin sammen med syre eller ammoiniak?",
+            "canswer":"Det danner giftige dampe.",
+            "wanswers": [
+                "Det skaber meget varme.",
+                "Det skaber et alt for effektivt rengøringsmiddel.",
+                "Det neutraliserer begge midler og gør dem ineffektive."
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"10",
+            "question":"Jordens baggrundsståling består primært af gamma-partikler.",
+            "canswer":false
+        },
+        {
+            "type":"multi",
+            "dmg":"10",
+            "question":"Entropi er brugt til at beskrive...?",
+            "canswer":"Mængden af uorden i universet.",
+            "wanswers": [
+                "Hvor hurtigt metal nedbrydes af vand.",
+                "Den mekanisme som forsager krystalisering.",
+                "Irationelle tal, så som pi og e."
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"Hvis solen pludseligt forsvandt, ville vi kunne måle at jordens bane ændrede sig før lyset gik ud.",
+            "canswer":false
+        },
+        {
+            "type":"tf",
+            "dmg":"10",
+            "question":"Ædelgasser er unikke fordi de har 8 elektroner i deres yderste skal og derfor ikke indgår i nogle kemiske reaktioner.",
+            "canswer":true
+        },
+        {
+            "type":"multi",
+            "dmg":"10",
+            "question":"\"Ornitologi\", \"Entomologi\" og \"Angelogi\" har hvad til fælles?",
+            "canswer":"De omhandler alle flyvende væsener.",
+            "wanswers": [
+                "De omhandler alle væsener som ligger æg.",
+                "De omhandler alle væsener som ikke er uddøde.",
+                "De omhandler alle væsener med spektakulære øjne."
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"10",
+            "question":"\"Reptantia\" gruppen indeholder (blandt andet) hummerer og krabber, men hvad er det identificerene træk som vil placere et krebsdyr i denne gruppe?",
+            "canswer":"De foretrækker at gå, fremfor at svømme.",
+            "wanswers": [
+                "De bruger primært deres klør til at jage.",
+                "De kan trække vejret på land.",
+                "Skallen over deres mave er delt op i mindst 4 sektioner.",
+                "De spiser primært reptiler."
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"10",
+            "question":"Reaktionen mellem saltsyre og magnesium bobler fordi en af produkterne er ilt.",
+            "canswer":false
+        },
+        {
+            "type":"multi",
+            "dmg":"10",
+            "question":"Hvis du taber en magnet gennem en kobber rør vil du opleve at...?",
+            "canswer":"Magneten falder langsomt.",
+            "wanswers": [
+                "Magneten flader med normal hastighed.",
+                "Magneten sætter sig fast inden i røret.",
+                "Magneten bliver acceleret."
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"10",
+            "question":"Hvad udskiller mest varme/energi? At splitte to atomer fra hindanden eller at sætte dem sammen?",
+            "canswer":"At splitte.",
+            "wanswers": [
+                "At samle.",
+                "De udskiller samme mængde varme/energi."
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"10",
+            "question":"Fe, Ag, Br og Ti er alle metaller.",
+            "canswer":false
+        },
+        {
+            "type":"multi",
+            "dmg":"10",
+            "question":"Hvis kategorien er \"Ædelgasser\" hvilken af nedenstående passer så IKKE ind?",
+            "canswer":"Hg",
+            "wanswers": [
+                "Kr",
+                "Ne",
+                "He",
+                "Ar",
+                "Xe"
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"10",
+            "question":"Hvis kategorien er \"SI-enheder\", hvilken af nedenstående passer så IKKE ind?",
+            "canswer":"fermi (F)",
+            "wanswers": [
+                "pascal (Pa)",
+                "weber (Wb)",
+                "ampere (A)",
+                "siemens (S)",
+                "gray (Gy)"
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"10",
+            "question":"We tre enheder: angstrom (Å), siegbahn (xu) og astronomisk enhed (AU) er alle en måde at beskrive...?",
+            "canswer":"Distancer.",
+            "wanswers": [
+                "Volumener.",
+                "Arealer.",
+                "Hastigheder."
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"10",
+            "question":"Kviksølv har et smeltepunkt på under 0 grader celsius.",
+            "canswer":true
+        }
+    ]
+}

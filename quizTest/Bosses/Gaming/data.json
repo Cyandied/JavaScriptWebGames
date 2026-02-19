@@ -1,0 +1,90 @@
+{
+    "name":"Gaming",
+    "displayname":"xX_G4M3R_G0d_Xx",
+    "health":50,
+    "questions": [
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"Pong var ikke det første video spil, det var \"Tennis for Two\", som blev spillet på et oscilloskop.",
+            "canswer":true
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Chrash Bandicoot, Playstation maskotten fra 90'erne, er navngivet efter hans art, en punggrævling (bandicoot), men hvad var hans oprindelige navn?",
+            "canswer":"Willy Wombat.",
+            "wanswers": [
+                "Elliott Elephant.",
+                "Typhoon Fox.",
+                "Taz Devil."
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Hvis kategorien er \"Nintendo karakterer\" hvilken passer så IKKE ind?",
+            "canswer":"Sonic.",
+            "wanswers": [
+                "Mario.",
+                "Prinsesse Peach.",
+                "Zelda.",
+                "Samus.",
+                "Little Mac."
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"Halo, er FPS spillet, hvor du spiller som Commander Shepard i kampen mod \"The Covenant\".",
+            "canswer":false
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Hvilken af følgene er ikke et citat fra Duke Nukem fra spilserien Duke Nukem?",
+            "canswer":"\"I've got balls of tungsten.\".",
+            "wanswers": [
+                "\"It's time to kick ass and chew bubble gum...and I'm all outta gum\".",
+                "\"You're an inspiration for birth control.\".",
+                "\"Your face, your ass—what's the difference?\"."
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"Mario er kendt for at redde prinsesser i hans primære spilserie, men i virkeligheden er han VVS'er.",
+            "canswer":true
+        },
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"Legend of Zelda er en spilserie, hvor du spiller som hovenkarakteren Link, som kan besejre skurken Ganon.",
+            "canswer":true
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"I Overwatch findes der (anno. 2025) 12 karakterer med \"support\" klassen, hvilken af de følgende var med ved launch af Overwatch 1?",
+            "canswer":"Zenyatta.",
+            "wanswers": [
+                "Ana.",
+                "Moira.",
+                "Baptiste.",
+                "Wuyang."
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Der er mange spil i genren \"Battle Royale\", men hvilken af følgnende var den første standalone?",
+            "canswer":"PlayerUnknown's Battlegrounds.",
+            "wanswers": [
+                "Fortnite.",
+                "The Culling.",
+                "Apex Legends.",
+                "Call of Duty: Warzone."
+            ]
+        }
+    ]
+}

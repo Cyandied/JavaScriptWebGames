@@ -1,0 +1,56 @@
+{
+    "name":"Tutorial",
+    "displayname":"Hjælper",
+    "health":50,
+    "questions": [
+        {
+            "type":"multi",
+            "dmg":"0",
+            "question":"Velkommen til quiz kamp! Her vil du kæmpe mod quiz mestre i deres helt egne kategorier. Men pas på, hvert spørgsmål du svarer forkert på vil resulterer i et stød, som langsomt dræner dit liv!",
+            "canswer":"Jeg glæder mig!",
+            "wanswers": [
+                "Jeg vil gerne hjem...",
+                "Hvad?"
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"0",
+            "question":"Der er to typer af spørgsmål. Dette er et sandt/falsk spørgsmål, hvor der kun er to svar mugligheder. Det du så før kan have mellem 2 og 5 muligheder.",
+            "canswer":true
+        },
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"Du har 50 hp, hver spørgsmål du svarer forkert på vil tage 10 hp fra dig, hvis du når 0, taber du.",
+            "canswer":false
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Snød jeg dig? Hvis du tykker på \"H\" knappen under din avatar, og svarer rigtigt, så får du liv tilbage.",
+            "canswer":"Giv mig liv tilbage.",
+            "wanswers": [
+                "Skad mig mere!"
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Alle modstanderer give dig 6 spørgsmål, hvis du svarer rigtigt på de første 5, så kan du springe over det 6, du gør nemlig skade på din modstander for hvert spørgsmål du får rigtigt.",
+            "canswer":"Skad min modstander.",
+            "wanswers": [
+                "Skad mig mere!"
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"10",
+            "question":"Hvis du trykker på \"S\" knappen under den avatar, så giver du dobbelt skade, så du kan afslutte på 4 ture. MEN, pas på, hvis du svarer forkert tager du dobbelt skade. Du kan kun bruge disse kræfter en gang per modstander.",
+            "canswer":"Skad min modstander.",
+            "wanswers": [
+                "Skad mig mere!"
+            ]
+        }
+    ]
+}

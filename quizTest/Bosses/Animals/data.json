@@ -1,0 +1,36 @@
+{
+    "name":"Animals",
+    "displayname":"Dyrepasser Danika",
+    "health":50,
+    "questions": [
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"Døgnfluen kan leve i op til 2 år som nymfe, men kun et par dage i deres sidste livsstadie.",
+            "canswer":true
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Et flodsvin er...?",
+            "canswer":"En gnaver.",
+            "wanswers": [
+                "Et svin.",
+                "En mår.",
+                "Et kvæg."
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Hvis kategorien er \"Dyr med striber\" hvilken passer så IKKE ind?",
+            "canswer":"Surikat.",
+            "wanswers": [
+                "Zebra.",
+                "Okapi.",
+                "Koralslange.",
+                "Canadisk jordegern."
+            ]
+        }
+    ]
+}

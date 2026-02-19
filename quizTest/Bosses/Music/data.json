@@ -1,0 +1,77 @@
+{
+    "name":"Music",
+    "displayname":"Mægtig Maestro",
+    "health":50,
+    "questions": [
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"\"Suck My Kiss\" er en Red Hot Chili Peppers sang, men det er \"Throw Away Your Television\" ikke.",
+            "canswer":false
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Rascal Flatts optog et cover af en sang originalt fra 1991 specifikt til brug i filmen Biler(2006), hvilken?",
+            "canswer":"Life is a Highway (Tom Cochrane).",
+            "wanswers": [
+                "Highway to Hell (AD/DC).",
+                "On the Road Again (Willie Nelson).",
+                "Bumpy Ride (Mohombi)."
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Hvis kategorien er \"Top hits 1990\" hvilken passer så IKKE ind?",
+            "canswer":"Hollaback Girl (Gwen Stefani).",
+            "wanswers": [
+                "Vogue (Madonna).",
+                "Pump Up the Jam (Technotronic).",
+                "We Didn't Start the Fire (Billy Joel).",
+                "Ice Ice Baby (Vanila Ice)."
+            ]
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Hvis kategorien er \"Top hits 2010\" hvilken passer så IKKE ind?",
+            "canswer":"Shape of You (Ed Sheeran).",
+            "wanswers": [
+                "Tik Tok (Kesha).",
+                "Hey, Soul Sister (Train).",
+                "Rude Boy (Rihanna).",
+                "In My Head (Jason Derulo)."
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"I Nirvana sangen \"Smells Like Teen Spirit\" bliver følgene cocktails nævnt: \"a mulatto\", \"an albino\" og \"a mosquito\".",
+            "canswer":true
+        },
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"\"Flight of the Bumblebee\" er sammensat mellem 1899 og 1900 og er af russisk opstammelse.",
+            "canswer":true
+        },
+        {
+            "type":"multi",
+            "dmg":"5",
+            "question":"Tchaikovsky's 1812 Overture bruger et unikt \"instrument\" i dens finale, som er?",
+            "canswer":"Kanoner.",
+            "wanswers": [
+                "Trækbasun.",
+                "Theremin",
+                "Gong"
+            ]
+        },
+        {
+            "type":"tf",
+            "dmg":"5",
+            "question":"Et klaver og en tromme er begge slagtøjsintrumenter.",
+            "canswer":true
+        }
+    ]
+}
